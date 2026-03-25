@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Troubleshoot Jaringan Internet</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-inner">
+      <span class="logo">🌐 NetFix</span>
+      <span class="tagline">Troubleshoot Jaringan Internet</span>
+    </div>
+  </header>
+
+  <main>
+    <!-- Landing / Pilih Masalah -->
+    <section id="home" class="card fade-in">
+      <h1>Apa masalah internet Anda?</h1>
+      <p class="subtitle">Pilih salah satu kategori di bawah untuk memulai troubleshooting.</p>
+
+      <div class="problem-grid">
+        <button class="problem-btn" data-problem="noInternet">
+          <span class="problem-icon">🔌</span>
+          <span class="problem-title">Internet Tidak Terhubung</span>
+          <span class="problem-desc">Tidak ada koneksi sama sekali ke internet</span>
+        </button>
+
+        <button class="problem-btn" data-problem="slowWifi">
+          <span class="problem-icon">🐢</span>
+          <span class="problem-title">WiFi Lemot</span>
+          <span class="problem-desc">Koneksi lambat, buffering, atau sering putus</span>
+        </button>
+
+        <button class="problem-btn" data-problem="cantAccess">
+          <span class="problem-icon">🚫</span>
+          <span class="problem-title">Tidak Bisa Akses Website</span>
+          <span class="problem-desc">Internet terhubung tapi website tertentu tidak bisa dibuka</span>
+        </button>
+
+        <button class="problem-btn" data-problem="ipConflict">
+          <span class="problem-icon">⚠️</span>
+          <span class="problem-title">IP Address Conflict</span>
+          <span class="problem-desc">Muncul peringatan konflik IP atau tidak dapat IP otomatis</span>
+        </button>
+
+        <button class="problem-btn" data-problem="dns">
+          <span class="problem-icon">🔍</span>
+          <span class="problem-title">DNS Problem</span>
+          <span class="problem-desc">Error DNS, "DNS not found", atau resolving host lama</span>
+        </button>
+
+        <button class="problem-btn" data-problem="wifiCantConnect">
+          <span class="problem-icon">📶</span>
+          <span class="problem-title">Tidak Bisa Connect WiFi</span>
+          <span class="problem-desc">WiFi terlihat tapi gagal tersambung</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Area Troubleshoot -->
+    <section id="troubleshoot" class="card fade-in" style="display:none">
+      <button id="btnBack" class="btn-back" title="Kembali">← Kembali</button>
+
+      <div id="stepContent">
+        <div class="step-icon" id="stepIcon"></div>
+        <h2 id="stepTitle"></h2>
+        <p id="stepDesc"></p>
+        <div id="stepTip" class="tip" style="display:none"></div>
+      </div>
+
+      <div id="stepActions" class="step-actions"></div>
+
+      <!-- Progress -->
+      <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+      <p class="progress-text" id="progressText"></p>
+    </section>
+
+    <!-- Hasil / Selesai -->
+    <section id="result" class="card fade-in" style="display:none">
+      <div class="result-icon" id="resultIcon"></div>
+      <h2 id="resultTitle"></h2>
+      <p id="resultDesc"></p>
+      <button class="btn btn-primary" id="btnHome">🏠 Kembali ke Beranda</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 NetFix &mdash; Troubleshoot Jaringan Internet Sederhana</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
